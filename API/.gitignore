@@ -1,0 +1,10 @@
+.vscode/
+obj/
+bin/
+packages/
+
+appsettings.json
+appsettings.Development.json
+settings.json
+launchSettings.json
+dotnet-tools.json
